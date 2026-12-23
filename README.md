@@ -10,6 +10,7 @@ Desenvolvedor Full Stack e estudante de Ciência da Computação na UFCG.
 ### Projetos no ar
 - [Quitaí](https://quitai-app.web.app): controle de faturas, mostra quem deve e quanto falta pagar (React e Firebase, com apoio de IA)
 - [Placar para jogo de cartas](https://fodinha-cartas.web.app): placar com ranking que funciona sem internet (React e Firebase, com apoio de IA)
+- [Copa Melarada](https://melarada-a67cf.web.app): bolão da Copa 2026 com palpites e ranking, usado pela família
 
 ### Experiência
 - Time de projetos da CodeX, empresa júnior da UFCG, no projeto Tribos

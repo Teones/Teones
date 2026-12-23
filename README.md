@@ -1,7 +1,6 @@
 ## Olá, eu sou o Teones 👋
 
 Desenvolvedor Full Stack e estudante de Ciência da Computação na UFCG.
-Em busca de estágio ou vaga júnior em desenvolvimento.
 
 ### 🚀 Projetos no ar
 - [Quitaí](https://quitai-app.web.app): controle de faturas, mostra quem deve e quanto falta pagar (React e Firebase, com apoio de IA)

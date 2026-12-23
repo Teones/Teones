@@ -1,20 +1,19 @@
-### Olá, meu nome é Teones
+## Olá, eu sou o Teones 👋
 
-- 🌱 Atualmente sou estudante de desenvolvimento web full stack pela plataforma de ensino online Driven e discente de Ciências da Computação pela UFCG.  
-- 🤔 Um eterno aprendiz, matando uma curiosidade e gerando novas 3.
-- ⚡ Fanático por esportes, e amante de jogos de tabuleiro.
+Desenvolvedor Full Stack e estudante de Ciência da Computação na UFCG.
 
-<!--
-**Teones/Teones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Tecnologias
+- **Linguagens:** Java, TypeScript, JavaScript e Python
+- **Web:** React, Node.js, Spring Boot, HTML e CSS
+- **Bancos e testes:** PostgreSQL, MongoDB, Prisma, Jest e Cypress
 
-Here are some ideas to get you started:
+### Projetos no ar
+- [Quitaí](https://quitai-app.web.app): controle de faturas, mostra quem deve e quanto falta pagar (React e Firebase, com apoio de IA)
+- [Placar para jogo de cartas](https://fodinha-cartas.web.app): placar com ranking que funciona sem internet (React e Firebase, com apoio de IA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Experiência
+- Time de projetos da CodeX, empresa júnior da UFCG, no projeto Tribos
+- Formação Full Stack na Driven Education (2021–2022)
+
+### Contato
+[LinkedIn](https://www.linkedin.com/in/teones-alex/) · teones.alex13@gmail.com
